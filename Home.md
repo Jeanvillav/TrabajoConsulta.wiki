@@ -48,3 +48,37 @@ Fecha de entrega
 La fecha de entrega será la semana 6, deberán buscar a su docente y presentar el
 trabajo, el mismo que debe incluir una breve documentación (Wiki del repositorio) y el
 código fuente que usaron. Todo esto debe estar ubicado en un proyecto de GitHub.
+I = ∫
+5
+3
+(−x2 + 8x − 12)d x ≅ 7.33
+I = ∫
+2
+0
+3x2d x ≅ 8
+I = ∫
+1
+−1
+(x + 2x2 − x3 + 5x4)d x ≅ 3.333
+I = ∫
+2
+1
+2x + 1
+x2 + x
+d x ≅ 1.09861
+I = ∫
+1
+0
+exd x ≅ 1.71828
+I = ∫
+3
+2
+1
+x − 1
+d x ≅ 0.828427
+I = ∫
+1
+0
+1
+1 + x2 d x ≅ 0.785398
+valorEsperado − valorObtenido
