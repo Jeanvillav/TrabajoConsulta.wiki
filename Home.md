@@ -24,7 +24,14 @@ Utilizando los conceptos expuestos anteriormente debe:
 
 1. Crear una función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función. Se recomienda analizar lo siguiente:
    1. El tipo de dato que devolverá la función integracion
+   El tipo de dato que devolverá la función "integracion" es un valor de tipo Double, ya que el resultado de la integración es un número real.
+
    2. ¿Cuáles son los parámetros que recibe la función?
+   Los parámetros que recibe la función "integracion" son 3:
+   -Una función que representa la función a integrar.
+   -Un valor de tipo Double que representa el límite inferior de la integral.
+   -Un valor de tipo Double que representa el límite superior de la integral.
+
 2. Aproxima el valor de las siguientes integrales definidas usando la función integracion creada en el paso 1.
    1. $\int_{5}^{3}(-x^2 + 8x - 12)dx \approx 7.33$
    2. $\int_{2}^{0}3x^2dx \approx 8$
