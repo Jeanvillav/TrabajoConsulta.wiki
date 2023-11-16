@@ -55,14 +55,14 @@ Los errores para cada aproximación se han calculado utilizando esta función.
 
 Los valores aproximados de las integrales definidas y sus correspondientes errores se muestran en la siguiente tabla:
 
-| Integral | Valor Aproximado | Error |
-|----------|-----------------|-------|
-| I1       | 7.3333          | 0.0133 |
-| I2       | 8.0000          | 0.0000 |
-| I3       | 3.3333          | 0.3333 |
-| I4       | 1.0986          | 0.0000 |
-| I5       | 1.7183          | 0.0000 |
-| I6       | 0.8284          | 0.0000 |
-| I7       | 0.7854          | 0.0000 |
+|   Integral  | Valor Aproximado| Error  |
+|-------------|-----------------|--------|
+| inte1       | 7.3333          | 0.0133 |
+| inte2       | 8.0000          | 0.0000 |
+| inte3       | 3.3333          | 0.3333 |
+| inte4       | 1.0986          | 0.0000 |
+| inte5       | 1.7183          | 0.0000 |
+| inte6       | 0.8284          | 0.0000 |
+| inte7       | 0.7854          | 0.0000 |
 
 
